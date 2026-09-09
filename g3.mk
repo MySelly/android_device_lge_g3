@@ -303,3 +303,11 @@ PRODUCT_PACKAGES += \
     wpa_supplicant.conf \
     WifiOverlay \
     TetheringConfigOverlay
+
+# ViPER4AndroidFX
+$(call inherit-product, packages/apps/ViPER4AndroidFX/config.mk)
+
+PRODUCT_PACKAGES += \
+    ViPER4AndroidFX \
+    libv4a_re
+
